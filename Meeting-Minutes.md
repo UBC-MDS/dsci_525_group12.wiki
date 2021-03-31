@@ -6,12 +6,12 @@ Items discussed:
 - Discussed general plan for milestone 
 
 
-To Do For next meeting: 
+ToDo for next meeting: 
 
--
+- Complete items 3/4 in our own notebooks on our own branch 
 
 
 Next Meeting @ March 31st @ 9pm
 
-- Consolidate notebooks 
+- Consolidate notebooks to create a master notebook
 - discuss next items to complete
