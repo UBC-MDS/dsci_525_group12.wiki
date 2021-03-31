@@ -6,6 +6,7 @@ Items discussed:
 - Finalized Team contract
 - Discussed issues/slack dynamics
 - Discussed general plan for milestone 
+- Arash will created the README introduction 
 
 
 ToDo for next meeting: 
