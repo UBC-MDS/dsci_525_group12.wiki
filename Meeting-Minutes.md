@@ -42,3 +42,23 @@ Next Meeting @ April 2nd @ 9pm
 - Review general discussion
 - discuss next items to complete
 ----------------------------------------------------------------
+----------------------------------------------------------------
+April 02 2021
+----------------------------------------------------------------
+
+Items discussed:
+- Consolidated 3 notebooks (Arash's discussion, Charles part 5, Neel part 6)
+- Reformatting of header numbers
+
+ToDo for next meeting: 
+
+- All members will re-run notebook (especially part 6) 
+- Neel will write discussion for part 6 based on re-runs
+- Charles will fill out tables with his information
+- Arash will add more discussion 
+
+Next Meeting @ April 3rd TBD (based on re-runs)
+
+- Finish discussion
+- Final review of Milestone
+----------------------------------------------------------------
